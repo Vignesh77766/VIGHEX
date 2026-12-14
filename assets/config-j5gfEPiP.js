@@ -1,0 +1,1 @@
+var e=``.replace(/\/+$/,``),t=!e,n={subscription:`studio`,username:`admin`,password:`admin@123`};export{n,t as r,e as t};
